@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "backdrop-1",
+      "description": "A cozy mouse living room with a tiny fireplace and a bookshelf filled with acorn-sized books.",
+      "imageUrl": "https://picsum.photos/seed/mb1/600/400",
+      "imageHint": "mouse house living room"
+    },
+    {
+      "id": "backdrop-2",
+      "description": "A miniature kitchen where a mouse family is preparing a cheese feast on a small wooden table.",
+      "imageUrl": "https://picsum.photos/seed/mb2/600/400",
+      "imageHint": "mouse kitchen"
+    },
+    {
+      "id": "backdrop-3",
+      "description": "A mouse bedroom with a thimble-sized bed and a window looking out at a moonlit garden.",
+      "imageUrl": "https://picsum.photos/seed/mb3/600/400",
+      "imageHint": "mouse bedroom"
+    },
+    {
+      "id": "backdrop-4",
+      "description": "A tiny mouse library with acorn chairs, leaf-paper scrolls, and glowing mushroom lamps.",
+      "imageUrl": "https://picsum.photos/seed/mb4/600/400",
+      "imageHint": "mouse library"
+    },
+    {
+      "id": "backdrop-5",
+      "description": "A mouse-sized bathroom with a seashell bathtub and a dewdrop mirror.",
+      "imageUrl": "https://picsum.photos/seed/mb5/600/400",
+      "imageHint": "mouse bathroom"
+    }
+  ]
+}
